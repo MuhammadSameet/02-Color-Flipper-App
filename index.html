@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project 02</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        #div1 {
+            width: 100%;
+            height: 100vh;
+            background-color: none;
+        }
+        .span {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px 0;
+            font-size: 23px;
+        }
+        ul {
+            width: 350px;
+            height: 200px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            list-style: none;
+            flex-wrap: wrap;
+            margin:10px auto;
+
+        }
+        .btn {
+            margin: 20px 10px;
+            width: 60px;
+            height: 60px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="div1">
+
+        <span class="span">Click button And Change the background color </span>
+        <ul id="ul">
+            <li class="btn" id="grey" style="background-color: grey;"></li>
+            <li class="btn" id="yellow" style="background-color: yellow;"></li>
+            <li class="btn" id="blue" style="background-color: blue;"></li>
+            <li class="btn" id="purple" style="background-color: purple;"></li>
+            <li class="btn" id="green" style="background-color: green;"></li>
+            <li class="btn" id="pink" style="background-color: pink;"></li>
+            <li class="btn" id="orange" style="background-color: orange;"></li>
+            <li class="btn" id="brown" style="background-color: brown;"></li>
+        </ul>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
